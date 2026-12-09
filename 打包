@@ -1,0 +1,6 @@
+#!/bin/env dash
+ROOT="$(dirname "$0")"
+
+cd "$ROOT"
+rustc -O 软件.rs -o 资源/ShellRun.Win.amd64.exe --target x86_64-pc-windows-gnu
+
