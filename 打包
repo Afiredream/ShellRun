@@ -5,3 +5,4 @@ cd "$ROOT"
 rustc -O 软件.rs -o 资源/ShellRun.Win.amd64.exe --target x86_64-pc-windows-gnu
 rustc -O 软件.rs -o 资源/ShellRun.Win.intel32.exe --target i686-pc-windows-gnu
 rustc -O 软件.rs -o 资源/ShellRun.Win.arm64.exe --target aarch64-pc-windows-gnullvm
+rustc -O 软件.rs -o 资源/ShellRun.Linux.amd64 --target x86_64-unknown-linux-gnu

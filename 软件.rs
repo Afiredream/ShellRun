@@ -1,3 +1,4 @@
+#![cfg_attr(target_os = "windows", windows_subsystem = "windows")]
 use std::{env, fs, path::PathBuf, process::Command};
 
 fn main() {
